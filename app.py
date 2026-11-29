@@ -8,7 +8,7 @@ from sklearn.metrics import pairwise_distances, silhouette_score
 
 st.set_page_config(page_title="Segmentasi Pelanggan Telco", page_icon="📡", layout="wide")
 
-DATA_PATH = "data/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+DATA_PATH = "WA_Fn-UseC_-Telco-Customer-Churn.csv"
 NUM = ["tenure", "MonthlyCharges", "TotalCharges"]
 CAT = ["gender", "SeniorCitizen", "Partner", "Dependents", "PhoneService", "MultipleLines",
        "InternetService", "OnlineSecurity", "OnlineBackup", "DeviceProtection", "TechSupport",

@@ -1,7 +1,11 @@
 # Telco Customer Segmentation Dashboard
 
-Streamlit dashboard that segments Telco customers with K-Means (tenure, monthly charges,
-number of services) and shows churn behavior per segment.
+Dashboard Streamlit untuk segmentasi pelanggan Telco (data campuran numerik + kategorik) dengan algoritma K-Prototypes (Huang, 1997, 1998).
+
+Fitur numerik (z-score): tenure, MonthlyCharges, TotalCharges
+Fitur kategorik: 16 atribut (gender, Contract, InternetService, PaymentMethod, dll.)
+Churn tidak dipakai untuk klasterisasi, hanya untuk memprofilkan segmen
+Pemilihan k: elbow (cost) dan silhouette (jarak Huang, sampel 1.500)
 
 ## Run locally
 ```bash
